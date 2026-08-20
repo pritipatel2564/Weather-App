@@ -1,0 +1,99 @@
+body{
+    height: 100%;
+    width: 100%;
+    background-image: url(clody.jpeg);
+    background-size: cover;
+
+}
+.weatherContent {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.weatherSearch {
+    background-color: white;
+    margin: 1rem 17rem;
+    padding: 0.5rem;
+    width: 15rem;
+    border-radius: 1rem;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+input{
+    border: none;
+    padding: 0.5rem;
+    border-radius: 1rem;
+}
+.weather-cards {
+    /* padding: 3rem 0 ; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    gap: 7rem;
+}
+.weatherData {
+    background-color: rgba(255, 255, 255, 0.556);
+    height: auto;
+    width: 15rem;
+    text-align: center;
+    border-radius: 2rem;
+    padding: 1rem;
+}
+.locations {
+    font-size: 1.5rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+.time {
+    text-align: center;
+    /* color: white; */
+}
+
+.weatherTemps {
+    background-color: rgba(255, 255, 255, 0.556);
+    height: auto;
+    width: 13rem;
+    text-align: center;
+    border-radius: 2rem;
+    padding: 1rem ;
+}
+.weatherdetails {
+    padding: 0 1rem;
+    margin-top: 1rem;
+    text-align: center;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    gap: 1rem;
+    border-radius: 2rem;
+    box-shadow: 0 0 8px 0 rgb(100, 99, 99);
+}
+i {
+    /* height: 3.5rem; */
+    /* width:; */
+    font-size: 1.5rem;
+    font-weight: bolder;
+}
+/* .feel, .humi, .winds, .press { */
+    /* display: flex;
+    flex-direction: column; */
+/* } */
+@media (max-width: 650px){
+    .weather-cards {
+        flex-direction: column;
+        padding: 1rem;
+    }
+    .date {
+        font-size: 1.5rem;
+    }
+    h1 {
+        padding: 0;
+        font-size: 1.5rem;
+        text-align: center;
+    }
+}

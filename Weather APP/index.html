@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <div class="weatherContent">
+    <form class="weatherSearch">
+        <i class="fa-solid fa-location-dot"></i>
+        <input type="search" class="searchCity" placeholder="search City...">
+        <!-- <i class="fa-regular fa-magnifying-glass"></i> -->
+        <i class="fa-solid fa-magnifying-glass"></i>
+
+    </form>
+    <div class="weather-cards">
+        <div class="weatherData">
+            <h1 class="temperature">160&deg;</h1>
+            <h1 class="description">cloudy</h1>
+            <p>Sunrise : <span class="sunrise"></span></p>
+            <p>Sunset : <span class="sunset"></span></p>
+            <hr>
+            <div class="locations">
+                <i class="fa-solid fa-location-dot"></i>
+                <p class="location">Location</p>
+            </div>
+        </div>
+        <div class="dateTimes">
+            <h1 class="time">Time</h1>
+            <h1 class="date">Date</h1>
+        </div>
+        <div class="weatherTemps">
+            <div class="weatherdetails">
+                <i class="fa-solid fa-temperature-half"></i>
+                <div class="feel">
+                    <h3>Feels Like</h3>
+                    <h1 class="feelLike">303&deg;</h1>
+                </div>
+            </div>
+            <div class="weatherdetails">
+                <i class="fa-solid fa-droplet"></i>
+                <div class="humi">
+                    <h3>Humidity</h3>
+                    <h1 class="humidity">42%</h1>
+                </div>
+            </div>
+            <div class="weatherdetails">
+                <i class="fa-solid fa-wind"></i>
+                <div class="winds">
+                    <h3>Wind</h3>
+                    <h1 class="wind">2.84 m/s</h1>
+                </div>
+            </div>
+            <div class="weatherdetails">
+                <i class="fa-solid fa-gauge"></i>
+                <div class="press">
+                    <h3>Pressure</h3>
+                    <h1 class="pressure">1016 hPa</h1>
+                </div>
+            </div>
+        </div>
+    </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
